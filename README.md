@@ -1,3 +1,7 @@
+# N.B. I (allanw) had pushed some local changes to the 'master' branch. Can compare these changes to the main branch (that's the default branch from the original Ionic repo)
+
+
+
 # Ionic Angular Conference Application
 
 This application is purely a kitchen-sink demo of the Ionic Framework and Angular.
