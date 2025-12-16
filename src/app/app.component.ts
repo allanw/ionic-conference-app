@@ -11,6 +11,8 @@ import { Storage } from '@ionic/storage';
 
 import { UserData } from './providers/user-data';
 
+import { AuthService } from './services/auth/auth.service';
+
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
@@ -53,8 +55,10 @@ export class AppComponent implements OnInit {
     private userData: UserData,
     private swUpdate: SwUpdate,
     private toastCtrl: ToastController,
+    private authService: AuthService
   ) {
     this.initializeApp();
+    this.authService.handleAuthentication();
   }
 
   async ngOnInit() {

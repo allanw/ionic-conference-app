@@ -24,9 +24,13 @@
                 <img [src]="speaker.profilePic" [alt]="speaker.name + ' profile picture'">
               </ion-avatar>
               <ion-label>
-                <h2>{{speaker.name}}</h2>
+                <div id="chart"></div>
+                <div id="mapId" style="height:200px"></div>
+
+                <h2>{{platform.platforms()}} {{speaker.name}}</h2>
                 <p>{{speaker.title}}</p>
               </ion-label>
+
             </ion-item>
           </ion-card-header>
 
@@ -40,7 +44,7 @@
 
               <ion-item detail="false" routerLink="/app/tabs/speakers/speaker-details/{{speaker.id}}">
                 <ion-label>
-                  <h3>About {{speaker.name}}</h3>
+                  <h3>About {{speaker.name}} word</h3>
                 </ion-label>
               </ion-item>
             </ion-list>
